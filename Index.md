@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [3sum Closest](./LeetCode/Medium/3sum%20Closest) - *Medium*
+
+## Uncategorized
+- [Trapping Rain Water](./LeetCode/Hard/Trapping%20Rain%20Water) - *Hard*
