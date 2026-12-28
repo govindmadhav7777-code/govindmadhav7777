@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Two Pointers
+- [3Sum](./LeetCode/Medium/3Sum) - *Medium*
 - [3sum Closest](./LeetCode/Medium/3sum%20Closest) - *Medium*
 
 ## Uncategorized
